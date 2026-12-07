@@ -1,0 +1,54 @@
+
+body{
+margin: 0;
+background: #76aec4;
+color:white;
+background: linear-gradient(180deg, rgba(118, 174, 196, 1) 0%, rgba(224, 168, 128, 1) 80%, rgb(255, 249, 195) 100%);
+}
+
+#script{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color:#380075;
+}
+
+#comix{
+    background-color: #bacbcd;
+    width: 800px;
+    height:fit-content;
+    margin: auto;
+    margin-top:0;
+    border-right:4px solid #392985;
+    border-left:4px solid #392985;
+    padding: 10px;
+}
+
+img{
+   max-width: 500px;
+   border: 2px  solid #0d0632;
+}
+
+#pics{
+   width: fit-content;
+    margin: auto;
+    margin-top: 10px;
+}
+
+#turn{
+   width: 200px;
+    height: 50px;
+    margin: auto;
+    border: 2px solid rgb(49, 105, 127);
+    background-color: rgba(118, 174, 196, 1);
+    text-align: center;   
+}
+
+#head{
+width: 820px;
+height: 200px;
+margin: auto;
+background-image: url(pics/citymorning.png);
+border-right:4px solid #392985;
+border-left:4px solid #392985;
+}

@@ -1,0 +1,63 @@
+body{
+margin: 0;
+background: #76aec4;
+color: white;
+background: linear-gradient(180deg, rgb(134, 234, 255) 0%, rgb(149, 197, 248) 80%, rgb(80, 111, 255) 100%);
+}
+
+#script{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color: rgb(0, 14, 81)
+}
+#Ruby{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color: #610000;
+}
+#Lea{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color: rgb(0, 89, 63)
+}
+
+#comix{
+    background-color: rgb(228, 239, 243);
+    width: 800px;
+    height:fit-content;
+    margin: auto;
+    margin-top:0;
+    border-right:4px solid rgb(80, 111, 255);
+    border-left:4px solid rgb(80, 111, 255);
+    padding: 10px;
+}
+
+img{
+   max-width: 500px;
+   border: 2px  solid rgb(48, 78, 217);
+}
+
+#pics{
+   width: fit-content;
+    margin: auto;
+    margin-top: 10px;
+}
+#turn{
+   width: 200px;
+    height: 50px;
+    margin: auto;
+    border: 2px solid rgb(70, 85, 153);
+    background-color: #8bbdd0;
+    text-align: center;   
+}
+#head{
+width: 820px;
+height: 200px;
+margin: auto;
+background-image: url(pics/waves.png);
+border-right:4px solid rgb(80, 111, 255);
+border-left:4px solid rgb(80, 111, 255);
+}

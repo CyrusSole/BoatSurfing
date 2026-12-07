@@ -1,0 +1,63 @@
+body{
+margin: 0;
+background: #76aec4;
+color: white;
+background: linear-gradient(180deg, rgb(235, 222, 200) 0%, rgb(159, 113, 86) 80%, rgb(118, 74, 49) 100%);
+}
+
+#script{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color: rgb(27, 16, 8)
+}
+#Ruby{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color: rgb(78, 3, 3)
+}
+#Lea{
+   width: 700px;
+    height: fit-content;
+    margin: auto;
+    color: rgb(0, 65, 46)
+}
+
+#comix{
+    background-color: rgb(171, 131, 107);
+    width: 800px;
+    height:fit-content;
+    margin: auto;
+    margin-top:0;
+    border-right:4px solid rgb(86, 48, 26);
+    border-left:4px solid rgb(86, 48, 26);
+    padding: 10px;
+}
+
+img{
+   max-width: 500px;
+   border: 2px  solid rgb(86, 48, 26);
+}
+
+#pics{
+   width: fit-content;
+    margin: auto;
+    margin-top: 10px;
+}
+#turn{
+   width: 200px;
+    height: 50px;
+    margin: auto;
+    border: 2px solid rgb(86, 48, 26);
+    background-color: rgb(159, 113, 86);
+    text-align: center;   
+}
+#head{
+width: 820px;
+height: 200px;
+margin: auto;
+background-image: url(pics/coffeecupss.png);
+border-right:4px solid rgb(86, 48, 26);
+border-left:4px solid rgb(86, 48, 26);
+}
